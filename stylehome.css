@@ -1,0 +1,489 @@
+/* Generali */
+*{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 200;
+}
+@font-face {
+    font-family: "Ardeco";
+    src: url(https://res.cloudinary.com/djoyzmrjo/raw/upload/v1780830456/Ardeco_ukjxai.ttf);
+}
+@font-face {
+    font-family: "Montserrat";
+    src: url(https://res.cloudinary.com/djoyzmrjo/raw/upload/v1780843161/Montserrat-VariableFont_wght_fxfqcm.ttf);
+}
+body{
+    background-color:#f8f8f8;
+    color: white;
+    margin: 0;
+}
+html{
+    scroll-behavior: smooth;
+}  
+/*------------------------------------------------------------------------------------------------ Nav */
+nav{
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #add8e6;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+}
+#logo-fontanashop{
+    width: 108.65px;
+    height: 32px;
+}
+.elemento-nav{
+    display: inline-block;
+    margin: 15px; 
+    font-weight: bold; 
+    font-family: Plus Jakarta sans, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serifS;
+}
+.anchor-nav{
+    text-decoration: none;
+    color: white;
+    font-family: Plus Jakarta sans, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serifS;
+    font-weight: 800;
+}
+.anchor-nav2{
+    text-decoration: none;
+    color: white;
+    font-family: Plus Jakarta sans, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serifS;
+}
+.tendina{
+    position: relative;
+}
+.menu-tendina{
+    position: absolute;
+    transform:translateX(-30px) ;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+    list-style: none;
+    padding: 10px;
+    width: 125px;
+    background-color: #0f246a;
+    margin-top: 20px;
+    font-size: small;
+}
+.tendina:hover .menu-tendina{
+    opacity: 1;
+    visibility: visible;
+}
+.button{
+    background-color:#add8e6;
+    color: #0F246A;
+    font-weight: 700;
+    padding: 12px 24px;
+    border: 2px solid #0f246a;
+    border-radius: 50px;
+    margin-right: 10px;
+}  
+.anchor-button{
+    text-decoration: none;
+    font-weight: 700;
+    color: #0F246A;
+}  
+/*------------------------------------------------------------------------------------------------ Header */
+header{
+    background-image: linear-gradient(to top, rgba(15,36,106,1), rgba(15,36,106,0.0)),
+    url(https://res.cloudinary.com/djoyzmrjo/image/upload/v1780768859/isbl_fullxfull.82513883_ndbgf78o_dnqvh1.webp);
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 700px;  
+    position: relative; 
+    top: 60px;
+}  
+.titoli{ 
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;   
+}
+#titolo-header{
+    margin: 0;  
+    font-size: 170px;
+    font-family: "Ardeco", sans-serif;
+    font-weight: 500;
+}
+#sottotitolo-header{
+    margin: 0;
+    margin-bottom: 100px;
+}   
+.invito {
+    position: absolute;
+    right: 50px;
+    top: 90%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+}
+.icon-header{
+    width: 20px;
+    height: auto;
+}
+.anchor-header{
+    text-decoration: none;
+    color: white;
+}
+/*------------------------------------------------------------------------------------------------ Main*/
+main{
+    color: #0f246a;
+}
+/*------------------------------------------------------------------------------------------- introduzione*/
+#introduzione{
+    height: 1100px;
+    background-color: #0f246a;
+}
+#contenitore-introduzione1{
+    display: flex;
+    justify-content: center;
+}
+#contenitore-introduzione2{
+    position: relative;
+}
+#titolo1-main{
+    font-weight: 500;
+    font-size: 65px;
+    font-family: "Ardeco", sans-serif;
+    color: #f8f8f8;
+}
+#immagine-main{
+    max-width: 1200px;
+    position: absolute;
+    transform: translateY(-53%);
+    left: -300px;
+}
+#contenitore-introduzione3{
+    color: #0f246a;
+    background-color: #add8e6;
+    display: flex;
+    justify-content: center;
+    padding-left: 550px;
+    margin-right: 50px;
+    margin-bottom: 25px;
+    margin-top: 25px;
+}
+.article-introduzione{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.perlinea{
+    border-right: 1px solid #0f246a;
+}
+.numeri-introduzione{
+    font-size: 100px;
+    font-family: "Ardeco", sans-serif;
+    margin: 0;
+}
+.scritte-introduzione{
+    font-size: 20px;
+}
+#contenitore-introduzione4{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 130px;
+}
+#immaginefinale-introduzione{
+    width: 900px;
+    height: 450px;
+    background-image: url(https://res.cloudinary.com/djoyzmrjo/image/upload/v1780939974/451dc2c1-99f9-4d9c-bede-3a495ff88bb5_hdu0lv.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#contenitore-introduzione5{
+    color: #f8f8f8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 50px;
+}
+.sottotitoli{
+    font-size: 40px;
+    font-family: "Ardeco", 'Times New Roman', Times, serif;
+}
+#pfinale-introduzione{
+    max-width: 600px;
+    text-align: justify;
+}
+/*--------------------------------------------------------------------------------------- sezione-galleria*/
+.paragrafo-galleria{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+#scritta-galleria{
+    max-width: 600px;
+    text-align: justify;
+}
+.contenitore-galleria{
+    display: flex;
+}
+.piccole-foto{
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+}
+.foto-grande{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+#foto-galleria1{
+    background-color: #0F246A;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 390px;
+    height: 400px;
+}
+#foto-galleria2{
+    background-color: #0F246A;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 390px;
+    height: 290px;
+    margin-top: 10px;
+}
+#foto-galleria3{
+    background-color: #0F246A;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 700px;
+    width: 700px;
+}
+#foto-galleria4{
+    background-color: #0F246A;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 390px;
+    height: 400px;
+}
+#foto-galleria5{
+    background-color: #0F246A;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 390px;
+    height: 290px;
+    margin-top: 10px;
+}
+#foto-galleria6{
+    background-color: #0F246A;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 745px;
+    height: 400px;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+#foto-galleria7{
+    background-color: #0F246A;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 745px;
+    height: 400px;
+}
+#contenitore-bottone{
+    height: 150px;
+    display: flex;
+    justify-content: center;
+}
+.button-sfondobianco{ 
+    color: #0F246A;
+    font-weight: 700;
+    padding: 12px 24px;
+    border: 2px solid #0f246a;
+    border-radius: 50px;
+    margin-right: 10px;
+    margin-top: 45px;
+    margin-bottom: 45px;
+}
+/*-------------------------------------------------------------------------------------- Sezione-Fornitori*/
+#contenitore-fornitori{
+    overflow: hidden;
+    width: 100%;
+}
+.track{
+    display: flex;
+    width: max-content;
+    animation: scroll 20s linear infinite;
+    margin: 0;
+    padding: 0;
+}
+@keyframes scroll{
+0% {
+    transform: translateX(0);
+}
+100%{
+    transform: translateX(-50%);
+}
+}
+.card{ 
+    height: 497px;
+    width: 368px;
+    border-radius: 10px;
+    margin: 10px;
+    position: relative;
+    overflow: hidden;
+}
+.overlay{ 
+    position: absolute;
+    inset: 0;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #0F246A;
+    opacity: 0;
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+.card:hover .overlay {
+    opacity: 1;
+    transform: scale(1);
+}
+.card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+/*--------------------------------------------------------------------------------------- sezione articoli*/
+.divisore-immagine{
+  width: 100%;
+  height: 700px;
+  background-image: linear-gradient( rgba(173,216,230,0.5)), url(https://res.cloudinary.com/djoyzmrjo/image/upload/v1781541938/venezia_giaccomo_guardi_oowo1d.jpg);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.titolo-articoli{
+   font-family: "Ardeco", 'Times New Roman', Times, serif;
+   font-size: 100px;
+   background-color: #add8e6;
+}
+.sottotitolo-articoli{
+    margin: 0;
+    margin-bottom: 100px;
+    font-weight: 500;
+    font-size: 20px;
+    background-color: #add8e6;
+}  
+#sezione-articoli{
+    position: relative;
+}  
+#invito2{
+    position: absolute;
+     right: 50px;
+    top: 90%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;   
+}
+#invito2-scritta{
+    background-color: #add8e6;
+    font-weight: 500;
+}   
+.icon-articoli{
+    width: 20px;
+    height: auto;
+    background-color: #add8e6;
+} 
+.sezione-cardarticoli {
+   background-color: white;
+} 
+.primariga-articoli{
+   display: flex;
+   justify-content: space-evenly;
+   padding-top: 100px;
+   padding-bottom: 200px;
+}  
+.card-articoli{
+  background-color: #add8e6;
+  width: 400px;
+  height: 500px;
+  border-radius: 10px;
+}  
+/*--------------------------------------------------------------------------------------------- newsletter*/
+.newsletter{
+  background-color: #add8e6;
+  width: 100%;
+  height: 300px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+} 
+.scritta-newsletter{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  max-width: 700px;
+  text-align: start;
+}  
+.sottotitolo-newsletter{
+    font-size: 60px;
+    font-family: "Ardeco", 'Times New Roman', Times, serif;
+    margin: 0;
+}
+#ciliegia-thomas{
+  width: 600px;
+}  
+/*------------------------------------------------------------------------------------------------- footer*/
+footer{
+  background-color: #0F246A;
+  width: 100%;
+  height: 600px;
+  color: white;
+  margin-top: 200px;
+}  
+.sezione-footer{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  margin-left: 100px;
+  margin-right: 100px;
+  border-bottom: solid 1px #add8e6;
+}  
+.about-us{
+  display: flex;
+  flex-direction: column;
+}  
+.titolino-footer{
+ font-weight: bold;
+}  
+.sezione-footer2{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 50px;
+  margin-left: 100px;
+  margin-right: 100px;
+}  
+.icone-social{
+ width: 35px;
+ height: auto;
+}  
+.paragrafo-finale{
+ display: flex;
+ justify-content: center;
+}  
+.scritta-finale{
+max-width: 600px;
+}  
